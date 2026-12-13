@@ -107,6 +107,10 @@ This library is licensed under the Apache License Version 2.0.
 
 # News and noteworthy
 
+v0.9.1 - work in progress
+* Requires at least ph-commons 12.9.2
+* `UpdateVersion` now reads the version via `BuildVersionInfo` from ph-commons 12.9.2
+
 v0.9.0 - 2026-11-09
 * Initial release.
 * Added the updater from EN 16931:2017 to EN 16931:2026 for CII D16B to D25A, UBL 2.1 Invoice to UBL 2.5 Invoice and UBL 2.1 Credit Note to UBL 2.5 Credit Note.
